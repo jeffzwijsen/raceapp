@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacybeleid – RaceApp</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.6;margin:0;background:#fafafa;color:#111}
+    .wrap{max-width:900px;margin:0 auto;padding:32px}
+    h1{font-size:2rem;margin:0 0 8px}
+    .muted{color:#666;font-size:0.95rem;margin-bottom:24px}
+    h2{margin-top:32px;font-size:1.4rem}
+    ul{padding-left:1.2em}
+    code{background:#eee;padding:2px 6px;border-radius:6px}
+    a{color:#0a66c2;text-decoration:none}
+    a:hover{text-decoration:underline}
+    footer{margin-top:40px;color:#666;font-size:.9rem}
+    .card{background:#fff;border:1px solid #e9e9e9;border-radius:12px;padding:20px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Privacybeleid</h1>
+    <p class="muted">Laatst bijgewerkt: <strong><span id="date"></span></strong></p>
+
+    <div class="card">
+      <p>Dit privacybeleid beschrijft hoe <strong>RaceApp</strong> (“de App”, “wij”, “ons”) omgaat met persoonsgegevens. Door de App te gebruiken ga je akkoord met dit beleid.</p>
+    </div>
+
+    <h2>Wie zijn wij?</h2>
+    <p><strong>RaceApp</strong> is een app voor het beheren en volgen van (ski)wedstrijden en trainingssessies.</p>
+
+    <h2>Welke gegevens verzamelen we?</h2>
+    <p>De App kan de volgende gegevens verwerken, afhankelijk van de functies die je gebruikt:</p>
+    <ul>
+      <li><strong>Accountgegevens</strong> (bij gebruik van inloggen): e‑mailadres, naam/alias. </li>
+      <li><strong>App‑gegevens</strong>: door jou ingevoerde racer- en sessiegegevens.</li>
+      <li><strong>Diagnostiek</strong>: crash‑rapporten en prestatiegegevens om de app te verbeteren.</li>
+      <li><strong>Bestanden/foto’s</strong> (optioneel): wanneer je ze zelf uploadt binnen de app.</li>
+    </ul>
+    <p><em>De App vraagt geen toegang tot locatie, contacten of microfoon tenzij expliciet nodig voor een functie en pas na toestemming.</em></p>
+
+    <h2>Waar gebruiken we de gegevens voor?</h2>
+    <ul>
+      <li>Om je account te kunnen aanmaken en je in te loggen.</li>
+      <li>Om wedstrijd- en trainingsfunctionaliteit te leveren.</li>
+      <li>Om de stabiliteit en veiligheid van de App te verbeteren.</li>
+      <li>Om te voldoen aan wettelijke verplichtingen.</li>
+    </ul>
+
+    <h2>Derden & verwerkers</h2>
+    <p>Wij maken gebruik van diensten van <strong>Google Firebase</strong> om de App te laten werken. Afhankelijk van de geïnstalleerde modules kunnen de volgende diensten actief zijn:</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> – inloggen (e‑mail/wachtwoord of federatief).</li>
+      <li><strong>Cloud Firestore</strong> – opslag van app‑gegevens.</li>
+      <li><strong>Firebase Storage</strong> – opslag van geüploade bestanden/foto’s.</li>
+      <li><strong>Crashlytics/Analytics</strong> – crashrapporten en basisstatistiek.</li>
+    </ul>
+    <p>Google treedt hierbij op als verwerker. Meer informatie vind je in het <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacyoverzicht</a>.</p>
+
+    <h2>Bewaartermijn</h2>
+    <p>We bewaren gegevens niet langer dan noodzakelijk voor de bovengenoemde doelen of zolang je account actief is. Je kunt op verzoek je gegevens laten verwijderen (zie <a href="#rechten">Jouw rechten</a>).</p>
+
+    <h2>Beveiliging</h2>
+    <p>We nemen passende technische en organisatorische maatregelen om je gegevens te beveiligen, waaronder toegangscontrole, versleutelde transportlagen (TLS) en beperkte toegangsrechten.</p>
+
+    <h2 id="rechten">Jouw rechten</h2>
+    <p>Afhankelijk van de wetgeving in je regio heb je recht op inzage, correctie, verwijdering en dataportabiliteit. Neem contact met ons op om een verzoek in te dienen.</p>
+
+    <h2>Kinderen</h2>
+    <p>De App is niet gericht op kinderen onder de 13 jaar. We verzamelen niet bewust gegevens van kinderen onder de 13. Als je denkt dat dit toch is gebeurd, neem contact met ons op zodat we gegevens kunnen verwijderen.</p>
+
+    <h2>Contact</h2>
+    <p>E‑mail: <a href="mailto:privacy@jouwdomein.nl">privacy@jouwdomein.nl</a></p>
+
+    <h2>Wijzigingen</h2>
+    <p>We kunnen dit privacybeleid van tijd tot tijd bijwerken. Wijzigingen worden hier gepubliceerd met een bijgewerkte datum.</p>
+
+    <footer>
+      © <span id="year"></span> RaceApp. Alle rechten voorbehouden.
+    </footer>
+  </main>
+  <script>
+    const d = new Date();
+    document.getElementById("year").textContent = d.getFullYear();
+    document.getElementById("date").textContent = d.toLocaleDateString("nl-NL");
+  </script>
+</body>
+</html>
